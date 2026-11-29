@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/shashwatyadav-007/LeetCode/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/shashwatyadav-007/LeetCode/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/shashwatyadav-007/LeetCode/tree/master/0283-move-zeroes) |
+| [0392-is-subsequence](https://github.com/shashwatyadav-007/LeetCode/tree/master/0392-is-subsequence) |
 | [0844-backspace-string-compare](https://github.com/shashwatyadav-007/LeetCode/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/shashwatyadav-007/LeetCode/tree/master/0876-middle-of-the-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/shashwatyadav-007/LeetCode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/shashwatyadav-007/LeetCode/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/shashwatyadav-007/LeetCode/tree/master/0242-valid-anagram) |
+| [0392-is-subsequence](https://github.com/shashwatyadav-007/LeetCode/tree/master/0392-is-subsequence) |
 | [0402-remove-k-digits](https://github.com/shashwatyadav-007/LeetCode/tree/master/0402-remove-k-digits) |
 | [0844-backspace-string-compare](https://github.com/shashwatyadav-007/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shashwatyadav-007/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -204,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/shashwatyadav-007/LeetCode/tree/master/0053-maximum-subarray) |
+| [0392-is-subsequence](https://github.com/shashwatyadav-007/LeetCode/tree/master/0392-is-subsequence) |
 | [0907-sum-of-subarray-minimums](https://github.com/shashwatyadav-007/LeetCode/tree/master/0907-sum-of-subarray-minimums) |
 ## Range Minimum/Maximum Query
 |  |
