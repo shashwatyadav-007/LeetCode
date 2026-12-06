@@ -6,8 +6,6 @@ class Solution:
             time+=math.ceil(arr[i]/hours)
         return time
     def minEatingSpeed(self, piles: list[int], h: int) -> int:
-        
-        n=len(piles)
         low=1
         high=max(piles)
         while(low<=high):
