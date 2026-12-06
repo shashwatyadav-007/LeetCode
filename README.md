@@ -112,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/shashwatyadav-007/LeetCode/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/shashwatyadav-007/LeetCode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/shashwatyadav-007/LeetCode/tree/master/0739-daily-temperatures) |
+| [0875-koko-eating-bananas](https://github.com/shashwatyadav-007/LeetCode/tree/master/0875-koko-eating-bananas) |
 | [0907-sum-of-subarray-minimums](https://github.com/shashwatyadav-007/LeetCode/tree/master/0907-sum-of-subarray-minimums) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/shashwatyadav-007/LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Divide and Conquer
@@ -242,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/shashwatyadav-007/LeetCode/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/shashwatyadav-007/LeetCode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/shashwatyadav-007/LeetCode/tree/master/0704-binary-search) |
+| [0875-koko-eating-bananas](https://github.com/shashwatyadav-007/LeetCode/tree/master/0875-koko-eating-bananas) |
 ## Bit Manipulation
 |  |
 | ------- |
