@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/shashwatyadav-007/LeetCode/tree/master/0402-remove-k-digits) |
 | [0415-add-strings](https://github.com/shashwatyadav-007/LeetCode/tree/master/0415-add-strings) |
 | [0709-to-lower-case](https://github.com/shashwatyadav-007/LeetCode/tree/master/0709-to-lower-case) |
+| [0796-rotate-string](https://github.com/shashwatyadav-007/LeetCode/tree/master/0796-rotate-string) |
 | [0844-backspace-string-compare](https://github.com/shashwatyadav-007/LeetCode/tree/master/0844-backspace-string-compare) |
 | [1021-remove-outermost-parentheses](https://github.com/shashwatyadav-007/LeetCode/tree/master/1021-remove-outermost-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shashwatyadav-007/LeetCode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
@@ -271,4 +272,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0933-number-of-recent-calls](https://github.com/shashwatyadav-007/LeetCode/tree/master/0933-number-of-recent-calls) |
+## String Matching
+|  |
+| ------- |
+| [0796-rotate-string](https://github.com/shashwatyadav-007/LeetCode/tree/master/0796-rotate-string) |
 <!---LeetCode Topics End-->
