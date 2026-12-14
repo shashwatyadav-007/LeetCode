@@ -29,6 +29,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/shashwatyadav-007/LeetCode/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/shashwatyadav-007/LeetCode/tree/master/0007-reverse-integer) |
+| [0066-plus-one](https://github.com/shashwatyadav-007/LeetCode/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shashwatyadav-007/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/shashwatyadav-007/LeetCode/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/shashwatyadav-007/LeetCode/tree/master/0268-missing-number) |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/shashwatyadav-007/LeetCode/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/shashwatyadav-007/LeetCode/tree/master/0053-maximum-subarray) |
 | [0054-spiral-matrix](https://github.com/shashwatyadav-007/LeetCode/tree/master/0054-spiral-matrix) |
+| [0066-plus-one](https://github.com/shashwatyadav-007/LeetCode/tree/master/0066-plus-one) |
 | [0084-largest-rectangle-in-histogram](https://github.com/shashwatyadav-007/LeetCode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0128-longest-consecutive-sequence](https://github.com/shashwatyadav-007/LeetCode/tree/master/0128-longest-consecutive-sequence) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shashwatyadav-007/LeetCode/tree/master/0150-evaluate-reverse-polish-notation) |
